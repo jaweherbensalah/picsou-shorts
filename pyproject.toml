@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "picsou-shorts"
+version = "1.0.0"
+description = "AI-powered short video generator featuring Uncle Scrooge (Picsou)"
+requires-python = ">=3.10"
+dependencies = [
+    "anthropic>=0.30.0",
+    "openai>=1.30.0",
+    "google-genai>=1.0.0",
+    "gTTS>=2.3.0",
+    "python-dotenv>=1.0.0",
+    "Pillow>=10.0.0",
+    "numpy>=1.26.0",
+    "click>=8.1.0",
+]
+
+[project.scripts]
+picsou-shorts = "src.main:cli"
+
+[tool.setuptools.packages.find]
+where = ["."]

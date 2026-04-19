@@ -1,0 +1,5 @@
+Sujet du monologue : {{PROMPT}}
+
+Langue : {{LANGUAGE}}
+
+Génère le monologue de Picsou sur ce sujet. Rappel : entre 80 et 200 mots, format JSON uniquement, sans backticks.
